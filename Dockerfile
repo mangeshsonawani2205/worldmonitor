@@ -1,7 +1,6 @@
 # =============================================================================
 # World Monitor — Docker Image
 # =============================================================================
-# Multi-stage build:
 #   builder       — installs deps, compiles TS handlers, builds Vite frontend
 #   runtime-deps  — installs only packages needed by unbundled raw JS handlers
 #   final         — nginx (static) + node (API) under supervisord
